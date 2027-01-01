@@ -8,8 +8,6 @@ class Solution:
 
         if isBadVersion(l) == True:
             return 1
-        if isBadVersion(n) == False:
-            return None
 
         while l < r:
             mid = (l+r)//2
